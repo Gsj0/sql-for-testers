@@ -131,3 +131,6 @@ python3 -m unittest discover -s test -v    # the six tests
 
 - Repository: https://github.com/Gsj0/sql-for-testers
 - Tags: #QA #Testing #SQL #DataQuality
+- Write-up: https://dev.to/usifz/null-is-not-unequal-three-sql-checks-i-had-to-fix-50p4
+- Bluesky: https://bsky.app/profile/usifz.bsky.social/post/3n5fuckbv4c2c
+- X post: pending (X is quiet this week)
