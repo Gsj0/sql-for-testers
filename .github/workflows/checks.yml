@@ -1,0 +1,23 @@
+name: Data checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m unittest discover -s test -v
+      - run: python3 run_checks.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: data-check-report
+          path: results/
