@@ -1,0 +1,10 @@
+{
+  "01_order_total_matches_items": {"must_find": [1003, 1004], "why": "one total that disagrees with its items, one NULL total with items present"},
+  "02_paid_without_payment": {"must_find": [1005], "why": "a paid order with no payment"},
+  "03_payment_exceeds_total": {"must_find": [1006], "why": "a payment larger than the order"},
+  "04_refund_exceeds_payment": {"must_find": [1007], "why": "a refund larger than its payment"},
+  "05_future_dates": {"must_find": [1008], "why": "an order placed in 2099"},
+  "06_zero_quantity_items": {"must_find": [1010], "why": "a line with quantity 0"},
+  "07_customers_without_orders": {"must_find": [3], "why": "a customer with no orders"},
+  "08_duplicate_line_items": {"must_find": [1009], "why": "the same sku twice in one order"}
+}
